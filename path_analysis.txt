@@ -1,0 +1,154 @@
+﻿
+Type Path                                                                                    
+---- ----                                                                                    
+User C:\Users\WontML\.cargo\bin                                                              
+User F:\ComfyUI_windows_portable\ComfyUI\comfyui-venv\Scripts                                
+User C:\Program Files\PowerShell\7                                                           
+User C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.0\bin\x64                        
+User C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.0\bin                            
+User C:\Program Files (x86)\VMware\VMware Workstation\bin\                                   
+User C:\Program Files\ImageMagick-7.1.1-Q16-HDRI                                             
+User C:\Program Files\ffmpeg-7.0.2-full_build\bin\ffmpeg.exe                                 
+User C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.8\bin                            
+User C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.8\libnvvp                        
+User C:\Program Files (x86)\oh-my-posh\bin\                                                  
+User C:\Program Files\Oculus\Support\oculus-runtime                                          
+User C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.6\bin                            
+User C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.6\libnvvp                        
+User C:\Users\WontML\miniconda3\condabin                                                     
+User C:\Users\WontML\AppData\Local\Programs\Python\Python310\Scripts\pip.exe                 
+User C:\Users\WontML\AppData\Local\Programs\Python\Python310\python.exe                      
+User C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.1\bin                            
+User C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.1\libnvvp                        
+User C:\Users\WontML\AppData\Local\Programs\Python\Python310\                                
+User C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.8\bin                            
+User C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.8\libnvvp                        
+User C:\Program Files\NVIDIA\CUDNN\v9.3\bin                                                  
+User C:\Windows\system32                                                                     
+User C:\Windows                                                                              
+User C:\Windows\System32\Wbem                                                                
+User C:\Windows\System32\WindowsPowerShell\v1.0\                                             
+User C:\Windows\System32\OpenSSH\                                                            
+User C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common                                  
+User C:\Program Files (x86)\Windows Kits\10\Windows Per                                      
+User C:\ProgramData\chocolatey\bin                                                           
+User c:\Users\WontML\AppData\Local\Programs\cursor\resources\app\bin                         
+User C:\Program Files\dotnet\                                                                
+User C:\Program Files\NVIDIA Corporation\NVIDIA app\NvDLISR                                  
+User C:\Program Files\eSpeak NG\                                                             
+User C:\Program Files\MongoDB\Server\8.0\bin                                                 
+User C:\Program Files\CMake\bin                                                              
+User C:\Program Files\Git\cmd                                                                
+User C:\Program Files\Go\bin                                                                 
+User C:\Program Files\PuTTY\                                                                 
+User C:\Program Files\nodejs\                                                                
+User C:\Users\WontML\AppData\Roaming\npm                                                     
+User C:\Program Files\komorebi\bin\                                                          
+User C:\Program Files\whkd\bin\                                                              
+User C:\Program Files\cursor\resources\app\bin                                               
+User C:\Program Files\PowerShell\7\                                                          
+User C:\Program Files\Docker\Docker\resources\bin                                            
+User C:\Program Files\NVIDIA Corporation\Nsight Compute 2025.3.1\                            
+User C:\Program Files\GitHub CLI\                                                            
+User C:\Program Files\usbipd-win\                                                            
+User C:\Users\WontML\AppData\Local\Programs\Python\Python313                                 
+User C:\Program Files (x86)\Arm GNU Toolchain arm-none-eabi\14.3 rel1\bin                    
+User C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common                                  
+User C:\Program Files (x86)\oh-my-posh\bin                                                   
+User C:\Program Files\CMake\bin                                                              
+User C:\Program Files\Docker\Docker\resources\bin                                            
+User C:\Program Files\dotnet                                                                 
+User C:\Program Files\eSpeak NG                                                              
+User C:\Program Files\Git\cmd                                                                
+User C:\Program Files\Go\bin                                                                 
+User C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.0\bin                            
+User C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.0\lipmvppe                       
+User C:\Program Files\ImageMagick-7.1.1-Q16-HDRI                                             
+User C:\Program Files\nodejs                                                                 
+User C:\Program Files\NVIDIA Corporation\Nsight Compute 2025.1.1                             
+User C:\Program Files\NVIDIA Corporation\NVIDIA app\NvDLISR                                  
+User C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.1\bin                            
+User C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.1\libnvvp                        
+User C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.6\bin                            
+User C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.6\libnvvp                        
+User C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.8\bin                            
+User C:\Program Files\NVIDIA\CUDNN\v9.3\bin                                                  
+User C:\Program Files\Oculus\Support\oculus-runtime                                          
+User C:\Program Files\PowerShell\7                                                           
+User C:\ProgramData\chocolatey\bin                                                           
+User C:\Users\WontML\.cache\lm-studio\bin                                                    
+User C:\Users\WontML\.local\bin                                                              
+User C:\Users\WontML\AppData\Local\Android\Sdk\platform-tools                                
+User C:\Users\WontML\AppData\Local\Microsoft\WindowsApps                                     
+User C:\Users\WontML\AppData\Local\Programs\Microsoft VS Code\bin                            
+User C:\Users\WontML\AppData\Local\Programs\Ollama                                           
+User C:\Users\WontML\AppData\Local\Programs\Python\Python310                                 
+User C:\Users\WontML\miniconda3\condabin                                                     
+User C:\Users\WontML\scoop\apps\imagemagick\current                                          
+User C:\Users\WontML\scoop\shims                                                             
+User C:\Windows                                                                              
+User C:\Windows\system32                                                                     
+User C:\Windows\System32\OpenSSH                                                             
+User C:\Windows\System32\Wbem                                                                
+User C:\Windows\System32\WindowsPowerShell\v1.0                                              
+User C:\Users\WontML\AppData\Local\Programs\Python\Python312\Scripts                         
+User C:\Program Files (x86)\Nmap                                                             
+User C:\Users\WontML\AppData\Local\Microsoft\WinGet\Packages\ggml.llamacpp_Microsoft.Winge...
+User C:\Users\WontML\AppData\Local\Microsoft\WinGet\Links                                    
+User C:\Users\WontML\AppData\Local\Programs\Antigravity\bin                                  
+User C:\Program Files (x86)\sox-14-4-2                                                       
+User C:\Users\WontML\AppData\Local\PowerToys\DSCModules\                                     
+
+
+
+Type   Path                                                                    Exists
+----   ----                                                                    ------
+System C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.0\bin\x64          True
+System C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.0\bin              True
+System C:\Program Files (x86)\VMware\VMware Workstation\bin\                     True
+System C:\Program Files\ImageMagick-7.1.1-Q16-HDRI                               True
+System C:\Program Files\ffmpeg-7.0.2-full_build\bin\ffmpeg.exe                   True
+System C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.8\bin              True
+System C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.8\libnvvp          True
+System C:\Program Files (x86)\oh-my-posh\bin\                                    True
+System C:\Program Files\Oculus\Support\oculus-runtime                            True
+System C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.6\bin              True
+System C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.6\libnvvp          True
+System C:\Users\WontML\miniconda3\condabin                                       True
+System C:\Users\WontML\AppData\Local\Programs\Python\Python310\Scripts\pip.exe   True
+System C:\Users\WontML\AppData\Local\Programs\Python\Python310\python.exe        True
+System C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.1\bin              True
+System C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.1\libnvvp          True
+System C:\Users\WontML\AppData\Local\Programs\Python\Python310\                  True
+System C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.8\bin              True
+System C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.8\libnvvp          True
+System C:\Program Files\NVIDIA\CUDNN\v9.3\bin                                    True
+System C:\Windows\system32                                                       True
+System C:\Windows                                                                True
+System C:\Windows\System32\Wbem                                                  True
+System C:\Windows\System32\WindowsPowerShell\v1.0\                               True
+System C:\Windows\System32\OpenSSH\                                              True
+System C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common                    True
+System C:\Program Files (x86)\Windows Kits\10\Windows Per                       False
+System C:\ProgramData\chocolatey\bin                                             True
+System c:\Users\WontML\AppData\Local\Programs\cursor\resources\app\bin          False
+System C:\Program Files\dotnet\                                                  True
+System C:\Program Files\NVIDIA Corporation\NVIDIA app\NvDLISR                    True
+System C:\Program Files\eSpeak NG\                                               True
+System C:\Program Files\MongoDB\Server\8.0\bin                                  False
+System C:\Program Files\CMake\bin                                                True
+System C:\Program Files\Git\cmd                                                  True
+System C:\Program Files\Go\bin                                                   True
+System C:\Program Files\PuTTY\                                                   True
+System C:\Program Files\nodejs\                                                  True
+System C:\Users\WontML\AppData\Roaming\npm                                       True
+System C:\Program Files\komorebi\bin\                                            True
+System C:\Program Files\whkd\bin\                                                True
+System C:\Program Files\cursor\resources\app\bin                                 True
+System C:\Program Files\PowerShell\7\                                            True
+System C:\Program Files\Docker\Docker\resources\bin                              True
+System C:\Program Files\NVIDIA Corporation\Nsight Compute 2025.3.1\              True
+System C:\Program Files\GitHub CLI\                                              True
+System C:\Program Files\usbipd-win\                                              True
+
+
