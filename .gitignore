@@ -5,3 +5,6 @@ dist/
 *.pyc
 path_analysis.txt
 path_backup_*.txt
+*.ps1
+backup.py
+*.spec
